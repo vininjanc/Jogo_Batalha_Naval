@@ -45,12 +45,12 @@ int main(){
 
     /* 2. Colocando os navios no tabuleiro: cada navio será representado por '3'
     e terá apenas 3 posições, ou seja, 3 índices preenchidos com '3' para cada um. */
-    //  2.1. Navio Horizontal: linha 2, colunas 3, 4, 5 (linha fixa e coluna móvel)
+    //  2.1. Navio Horizontal: índice 2 (linha 3), colunas D, E, F (linha fixa e coluna móvel)
     tabuleiro[2][3] = 3;
     tabuleiro[2][4] = 3;
     tabuleiro[2][5] = 3;
 
-    //  2.2. Navio vertical: linhas 5, 6 e 7 e coluna 7 (linha móvel e coluna fixa)
+    //  2.2. Navio vertical: índices 5, 6 e 7 (linhas 6, 7 e 8) e coluna H (linha móvel e coluna fixa)
     tabuleiro[5][7] = 3;
     tabuleiro[6][7] = 3;
     tabuleiro[7][7] = 3;
