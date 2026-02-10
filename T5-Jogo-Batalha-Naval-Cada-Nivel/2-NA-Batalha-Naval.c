@@ -1,6 +1,6 @@
 /*
 Situação Problema:
-Fazer um código de batalha naval nível iniciante.
+Fazer um código de batalha naval nível Aventureiro.
 
 1. INÍCIO
     Criar navios na diagonal
