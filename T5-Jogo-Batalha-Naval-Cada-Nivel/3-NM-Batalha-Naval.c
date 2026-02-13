@@ -181,8 +181,8 @@ int main(){
 
     int linha[10] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}; // Cabeçalho das linhas
 
-    printf(" > TABULEIRO DE BATALHA NAVAL <\n");
-    printf("   (0 = água, 3 = navio)\n"); //Legenda para interpretação dos valores do tabuleiro
+    printf("    > TABULEIRO DE BATALHA NAVAL <\n");
+    printf("(0 = Água; 3 = Navio; 5 = Habilidade)\n"); //Legenda para interpretação dos valores do tabuleiro
     printf("\n"); //Linha em branco para separar a legenda do tabuleiro
     printf("    A  B  C  D  E  F  G  H  I  J\n"); // Cabeçalho das colunas da matriz, estético
 
