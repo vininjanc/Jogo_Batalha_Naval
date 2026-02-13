@@ -148,7 +148,7 @@ int main(){
         }
     }
 
-    // 3.4.2. Octaedro
+    // 3.4.3. OCTAEDRO
     int origem_linha_octaedro = 7;  // Coordenada escolhida para o centro do ataque (Linha 5 visual)
     int origem_coluna_octaedro = 1; // Coordenada escolhida para o centro do ataque (Coluna E visual)
     int centro_matriz_octaedro = 2; // O centro da matriz 5x5 é o índice 2
