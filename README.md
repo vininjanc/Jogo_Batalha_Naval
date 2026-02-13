@@ -95,4 +95,3 @@ O tabuleiro exibe números para representar diferentes elementos:
   <p>Desenvolvido por <strong>Vinícius Silva</strong>.</p>
   <p><em>"Tudo quanto fizerdes, fazei-o de todo o coração, como ao Senhor, e não aos homens." (Colossenses 3:23)</em></p>
 </div>
-```
